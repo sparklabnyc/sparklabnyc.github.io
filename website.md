@@ -10,7 +10,30 @@ We would really appreciate if you use that email as a first port of call, as it 
 ## Opportunties to join SPARK Lab NYC
 ### Open positions
 
-Watch this space!
+<b>Spring 2027 APEx opportunities</b>
+
+SPARK Lab NYC is seeking a research assistant for the ongoing project ‘Carceral Climates’.
+
+<b>Research Assistant: Climate Intervention Study</b>
+ 
+This person will manage a database on existing environmental health interventions for incarcerated people, as well as assist with data extraction for a study on heat health policies in carceral settings. There will be an opportunity to continue contributing to this project beyond the APEx depending on successful completion of tasks. 
+ 
+Start Date: January 15th, 2027
+ 
+<b>Desired Qualifications</b>
+
+- Strong organizational and workflow management skills
+- Familiarity with working with R and/or Excel
+- Experience or interest in data extraction and content analysis
+
+<b>Position Details</b>
+
+- Open to Columbia Mailman masters students
+- Applicants must submit a resume and cover letter part of the application process.
+- Employment Type: Part-time
+- Compensation: $25/hr
+
+To apply, please send your resume/CV and cover letter to sparklabnyc@cumc.columbia.edu with the subject line ‘SPARK Lab APEx Application’.
 
 ### Previously filled positions
 
@@ -24,28 +47,32 @@ SPARK Lab NYC is seeking two research assistants (one filled, previous details b
 <b>Research Assistant: Focus group Coordinator</b>
 
 This person will assist in organizing focus groups between formerly incarcerated people, policy makers, journalists, and lawyers. 
-Start Date: June 1st 2026
-Desired Qualifications
 
-Strong interpersonal skills
-Experience or interest in qualitative methodologies and community-engaged research
+Start Date: June 1st 2026
+
+<b>Desired Qualifications</b>
+
+- Strong interpersonal skills
+- Experience or interest in qualitative methodologies and community-engaged research
 
 <b>Position Details</b>
 
-Open to Columbia Mailman masters students
-Applicants must submit a resume and cover letter part of the application process.
-Employment Type: Part-time
-Compensation: $25/hr
+- Open to Columbia Mailman masters students
+- Applicants must submit a resume and cover letter part of the application process.
+- Employment Type: Part-time
+- Compensation: $25/hr
 
 <b>Research Assistant: Data management and analysis (posted February 2026)</b>
 
 This person will assist with cleaning and preparing large datasets for statistical analyses.
-Start Date: March 1st 2026
-Desired Qualifications
 
-Strong data analysis skills
-Knowledge of working with large, complex datasets
-Proficiency in at least one programming language (R or Python preferred)
+Start Date: March 1st 2026
+
+<b>Desired Qualifications</b>
+
+- Strong data analysis skills
+- Knowledge of working with large, complex datasets
+- Proficiency in at least one programming language (R or Python preferred)
 
 To apply, please send your resume/CV and cover letter to ac5739@cumc.columbia.edu with the subject line 'SPARK Lab APEx Application'.
 
