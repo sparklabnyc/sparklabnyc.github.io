@@ -314,7 +314,7 @@ To apply, please send your resume/CV and cover letter to ac5739@cumc.columbia.ed
 ## Press coverage
 ### 2026
 
-b>Global Heat Forum, Bangkok</b>
+<b>Global Heat Forum, Bangkok</b>
 
 - <a href=https://heathealth.info/news/surviving-the-climate-who-knew-a-survival-podcast-could-be-this-fun/ target="_blank">Surviving the Climate – Who knew a survival podcast could be this fun?</a>, <b>GHHIN newsletter</b>, October 2026<br>
 
